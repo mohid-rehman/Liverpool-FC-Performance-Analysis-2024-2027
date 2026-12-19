@@ -22,11 +22,11 @@ By normalizing points and goalscoring metrics per fixture, the analysis compares
 | *2026/27* | Phase 2 (6–15) | 5–2–3 | 17 | *1.70* | 1.40 | 1.10 |
 
 * *2024/25 Consistency:* Liverpool maintained an identical *2.40 PPG* across both phases, pairing strong early defensive solidity (0.20 GA/G) with steady attacking output.
-* *2025/26 Mid-Autumn Drop:* After starting 5–0–0 (*3.00 PPG), Liverpool fell by 73.3% to **0.80 PPG* across Matches 6–15 due to a simultaneous decline in goals scored (2.20 to 1.30 GF/G) and spike in goals conceded (1.00 to 1.90 GA/G).
+* *2025/26 Mid-Autumn Drop:* After starting 5–0–0 (3.00 PPG), Liverpool fell by 73.3% to **0.80 PPG* across Matches 6–15 due to a simultaneous decline in goals scored (2.20 to 1.30 GF/G) and spike in goals conceded (1.00 to 1.90 GA/G).
 * *2026/27 Stability:* Under new management, Liverpool demonstrated low variance between Phase 1 (*1.80 PPG) and Phase 2 (1.70 PPG*), finishing the 15-match window with 26 points.
 
 ## Repository Contents
-* Liverpool_FC_Early_Season_Analysis_Revised.pdf — Full research report with visualizations and methodology.
+* Liverpool_FC_Performance_Analysis_2024-2027.pdf — Full research report with visualizations and methodology.
 * liverpool_45_matches.csv — Consolidated match-level dataset sourced from FBref.
 * Liverpool_project.ipynb — Jupyter Notebook used to clean match logs, compute phase averages, and generate figures.
-*
+
