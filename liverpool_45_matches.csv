@@ -1,0 +1,46 @@
+Season,Match_No,Date,Round,Venue,Opponent,Result,GF,GA,Poss,Formation
+2024-2025,1,2024-08-17,Matchweek 1,Away,Ipswich Town,W,2,0,62,4-2-3-1
+2024-2025,2,2024-08-25,Matchweek 2,Home,Brentford,W,2,0,63,4-2-3-1
+2024-2025,3,2024-09-01,Matchweek 3,Away,Manchester Utd,W,3,0,47,4-2-3-1
+2024-2025,4,2024-09-14,Matchweek 4,Home,Nottingham,L,0,1,69,4-2-3-1
+2024-2025,5,2024-09-21,Matchweek 5,Home,Bournemouth,W,3,0,59,4-2-3-1
+2024-2025,6,2024-09-28,Matchweek 6,Away,Wolves,W,2,1,55,4-2-3-1
+2024-2025,7,2024-10-05,Matchweek 7,Away,Crystal Palace,W,1,0,68,4-2-3-1
+2024-2025,8,2024-10-20,Matchweek 8,Home,Chelsea,W,2,1,43,4-2-3-1
+2024-2025,9,2024-10-27,Matchweek 9,Away,Arsenal,D,2,2,55,4-2-3-1
+2024-2025,10,2024-11-02,Matchweek 10,Home,Brighton,W,2,1,49,4-2-3-1
+2024-2025,11,2024-11-09,Matchweek 11,Home,Aston Villa,W,2,0,63,4-2-3-1
+2024-2025,12,2024-11-24,Matchweek 12,Away,Southampton,W,3,2,62,4-2-3-1
+2024-2025,13,2024-12-01,Matchweek 13,Home,Manchester City,W,2,0,44,4-2-3-1
+2024-2025,14,2024-12-04,Matchweek 14,Away,Newcastle,D,3,3,59,4-2-3-1
+2024-2025,15,2024-12-14,Matchweek 16,Home,Fulham,D,2,2,61,4-3-3
+2025-2026,1,2025-08-15,Matchweek 1,Home,Bournemouth,W,4,2,61,4-2-3-1
+2025-2026,2,2025-08-25,Matchweek 2,Away,Newcastle,W,3,2,63,4-2-3-1
+2025-2026,3,2025-08-31,Matchweek 3,Home,Arsenal,W,1,0,53,4-2-3-1
+2025-2026,4,2025-09-14,Matchweek 4,Away,Burnley,W,1,0,81,4-2-3-1
+2025-2026,5,2025-09-20,Matchweek 5,Home,Everton,W,2,1,58,4-2-3-1
+2025-2026,6,2025-09-27,Matchweek 6,Away,Crystal Palace,L,1,2,72,4-2-3-1
+2025-2026,7,2025-10-04,Matchweek 7,Away,Chelsea,L,1,2,47,4-2-3-1
+2025-2026,8,2025-10-19,Matchweek 8,Home,Manchester Utd,L,1,2,63,4-2-3-1
+2025-2026,9,2025-10-25,Matchweek 9,Away,Brentford,L,2,3,66,4-2-3-1
+2025-2026,10,2025-11-01,Matchweek 10,Home,Aston Villa,W,2,0,54,4-2-3-1
+2025-2026,11,2025-11-09,Matchweek 11,Away,Manchester City,L,0,3,51,4-2-3-1
+2025-2026,12,2025-11-22,Matchweek 12,Home,Nottingham,L,0,3,74,4-3-3
+2025-2026,13,2025-11-30,Matchweek 13,Away,West Ham,W,2,0,56,4-2-3-1
+2025-2026,14,2025-12-03,Matchweek 14,Home,Sunderland,D,1,1,68,4-2-3-1
+2025-2026,15,2025-12-06,Matchweek 15,Away,Leeds United,D,3,3,55,4-2-3-1
+2026-2027,1,2026-08-23,Matchweek 1,Away,Newcastle,D,2,2,61,4-2-3-1
+2026-2027,2,2026-08-29,Matchweek 2,Home,Nottingham,D,2,2,69,4-2-3-1
+2026-2027,3,2026-09-04,Matchweek 3,Away,Ipswich Town,W,2,0,55,4-2-3-1
+2026-2027,4,2026-09-12,Matchweek 4,Home,Fulham,D,0,0,56,4-2-3-1
+2026-2027,5,2026-09-20,Matchweek 5,Away,Bournemouth,W,1,0,54,4-2-3-1
+2026-2027,6,2026-10-11,Matchweek 6,Home,Manchester City,L,0,3,35,4-2-3-1
+2026-2027,7,2026-10-17,Matchweek 7,Away,Brentford,W,2,1,60,4-2-3-1
+2026-2027,8,2026-10-25,Matchweek 8,Home,Brighton,W,2,0,36,4-2-3-1
+2026-2027,9,2026-11-01,Matchweek 9,Home,Arsenal,L,0,1,56,4-2-3-1
+2026-2027,10,2026-11-08,Matchweek 10,Away,Crystal Palace,W,3,1,47,4-2-3-1
+2026-2027,11,2026-11-22,Matchweek 11,Home,Manchester Utd,W,4,0,63,4-2-3-1
+2026-2027,12,2026-11-29,Matchweek 12,Away,Everton,D,1,1,64,4-2-3-1
+2026-2027,13,2026-12-02,Matchweek 13,Home,Sunderland,W,2,1,69,4-2-3-1
+2026-2027,14,2026-12-05,Matchweek 14,Away,Chelsea,L,0,3,46,4-2-3-1
+2026-2027,15,2026-12-12,Matchweek 15,Home,Leeds United,D,0,0,52,4-2-3-1
